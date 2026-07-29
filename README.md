@@ -19,6 +19,4 @@ A clean, ready-to-use template for building ASP.NET Core Minimal APIs using:
 
 ## How to Run
 
-dotnet restore
-dotnet ef database update
-dotnet run
+Press `F5` or click the **Run** button in Visual Studio to start the application. 🚀
